@@ -1,0 +1,6 @@
+{
+  "name": "Map Tile & Image Comparator",
+  "description": "An interactive comparison tool for map tile layers (such as Sentinel satellite imagery, XYZ tiles, and WebMercator cog views) and static images using slider swipe, opacity, glass magnifier, and side-by-side structures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
